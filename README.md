@@ -17,9 +17,15 @@ It runs entirely on Google Apps Script: no server, no hosting bill, no app to in
 
 ## Why I built this
 
-Many people keep their life across several Google accounts: personal, work, side projects. Even with them all shared into one calendar view, it's easy to miss a meeting, because a popup is easy to ignore.
+Honestly? I'm bad at getting onto meetings on time.
 
-I wanted something that **interrupts** me the way a person tapping my shoulder would, costs nothing to run, and needs no infrastructure to maintain.
+I'd see the calendar popup, think *"yep, two minutes"*, go back to whatever I was debugging, and look up ten minutes later to a "you joining?" message. Notifications didn't work on me: they were too easy to swipe away, too quiet, and too often lost under twenty other pings.
+
+What *did* work was someone calling me. A ringing phone is hard to ignore.
+
+So I built this as a fun weekend side project: a tiny script that makes my calendar call me a minute before every meeting. I wanted it to cost nothing, need no servers, and work across all my calendars (work, personal and side projects) in one place. Google Apps Script plus a Telegram voice call fit that perfectly.
+
+It's a scrappy v1 that solves a real, slightly embarrassing problem. I'll keep improving it as I go (see the roadmap below).
 
 ## Features
 
